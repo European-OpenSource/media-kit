@@ -1,5 +1,9 @@
 # European OpenSource - Media Kit
 
+> [!IMPORTANT]
+> **European OpenSource is archived.** This media kit stays available as a read-only snapshot. Read
+> [why the project is archived](https://github.com/European-OpenSource/europeanopensource.eu#why-it-is-archived).
+
 Welcome to the official Media Kit of European OpenSource.
 
 Here you'll find all the assets, guidelines, and information needed to properly represent our organization.
@@ -53,7 +57,7 @@ We envision a world where technology serves as a means, grounded in freedom, to 
 
 ### Official Social Media
 
-- **Website**: [europeanopensource.eu](https://europeanopensource.eu/)
+- **Website**: [european-opensource.github.io/europeanopensource.eu](https://european-opensource.github.io/europeanopensource.eu)
 - **GitHub**: [@European-OpenSource](https://github.com/European-OpenSource)
 - **LinkedIn**: [European OpenSource](https://linkedin.com/company/european-opensource)
 
